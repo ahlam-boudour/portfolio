@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Ahlam Boudour – Étudiante en Licence Sciences pour l'ingénieur, parcours Électronique, Électrotechnique et Automatique (EEA) à l'Université Clermont Auvergne.">
+  <title>Ahlam Boudour | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Particle Background -->
+  <div class="particles">
+    <canvas id="particles-canvas"></canvas>
+  </div>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="nav-overlay"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="logo">AB.</a>
+      <div class="hamburger" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div class="nav-links">
+        <a href="#about"><span class="nav-number">01.</span>À propos</a>
+        <a href="#education"><span class="nav-number">02.</span>Formation</a>
+        <a href="#skills"><span class="nav-number">03.</span>Compétences</a>
+        <a href="#projects"><span class="nav-number">04.</span>Projets</a>
+        <a href="#experience"><span class="nav-number">05.</span>Expériences</a>
+        <a href="#contact"><span class="nav-number">06.</span>Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-greeting">Bonjour, je suis</span>
+        <h1 class="hero-name">Ahlam Boudour</h1>
+        <p class="hero-title">Passionnée par l'<span class="typed-text"></span></p>
+        <p class="hero-description">
+          Étudiante en Licence Sciences pour l'ingénieur – parcours Électronique, 
+          Électrotechnique et Automatique (EEA) à l'Université Clermont Auvergne. 
+          Je conçois des systèmes intelligents et des solutions innovantes.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">
+            <span>🔬</span> Mes Projets
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <span>✉️</span> Me Contacter
+          </a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="hero-image-wrapper">
+          <img src="image.png" alt="Ahlam Boudour – Portrait">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-number">01.</span>
+        <h2 class="section-title">À propos de moi</h2>
+      </div>
+      <div class="about-content reveal">
+        <div class="about-text">
+          <p>
+            Je suis une étudiante passionnée par l'<strong>électronique</strong>, l'<strong>électrotechnique</strong> 
+            et les <strong>systèmes intelligents</strong>. Mon parcours académique m'a permis de développer 
+            des compétences variées allant de la conception de circuits à la programmation de systèmes embarqués.
+          </p>
+          <p>
+            J'ai obtenu un <strong>DUT en Génie Électrique et Énergies Renouvelables</strong> à l'École Supérieure 
+            de Technologie d'Oujda, avant d'intégrer le cycle ingénieur en <strong>Robotique et Objets Connectés</strong> 
+            à l'École Nationale de l'Intelligence Artificielle et du Digital à Berkane.
+          </p>
+          <p>
+            Actuellement, je poursuis mes études en <strong>Licence Sciences pour l'ingénieur</strong>, 
+            parcours Électronique, Électrotechnique et Automatique à l'<strong>Université Clermont Auvergne</strong>.
+          </p>
+        </div>
+        <div class="about-highlights">
+          <div class="highlight-card">
+            <div class="highlight-icon">🎓</div>
+            <div class="highlight-label">Formation actuelle</div>
+            <div class="highlight-value">L3 EEA – Clermont-Ferrand</div>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-icon">⚡</div>
+            <div class="highlight-label">Spécialisation</div>
+            <div class="highlight-value">Électronique & Automatique</div>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-icon">🌍</div>
+            <div class="highlight-label">Parcours international</div>
+            <div class="highlight-value">Maroc → France</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section class="section" id="education">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-number">02.</span>
+        <h2 class="section-title">Formation</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-date">2025 – 2026</div>
+          <div class="timeline-card">
+            <h3>Licence Sciences pour l'ingénieur</h3>
+            <p class="institution">Électronique, Électrotechnique et Automatique</p>
+            <p class="location">Université Clermont Auvergne – Clermont-Ferrand, France</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-date">2024 – 2025</div>
+          <div class="timeline-card">
+            <h3>Cycle Ingénieur – Robotique et Objets Connectés</h3>
+            <p class="institution">École Nationale de l'Intelligence Artificielle et du Digital</p>
+            <p class="location">Berkane, Maroc</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-date">2022 – 2024</div>
+          <div class="timeline-card">
+            <h3>DUT Génie Électrique et Énergies Renouvelables</h3>
+            <p class="institution">École Supérieure de Technologie</p>
+            <p class="location">Oujda, Maroc</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-date">2022</div>
+          <div class="timeline-card">
+            <h3>Baccalauréat Sciences Expérimentales</h3>
+            <p class="institution">Option Sciences Physiques</p>
+            <span class="badge">✨ Mention Bien</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-number">03.</span>
+        <h2 class="section-title">Compétences</h2>
+      </div>
+      <div class="skills-grid reveal">
+        <!-- Languages -->
+        <div class="skill-category">
+          <div class="skill-category-icon">💻</div>
+          <h3>Langages</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <span class="skill-dot"></span> C / C++
+            </div>
+            <div class="skill-item">
+              <span class="skill-dot"></span> Java
+            </div>
+            <div class="skill-item">
+              <span class="skill-dot"></span> Python
+            </div>
+            <div class="skill-item">
+              <span class="skill-dot"></span> JavaScript
+            </div>
+          </div>
+        </div>
+        <!-- Software -->
+        <div class="skill-category">
+          <div class="skill-category-icon">🛠️</div>
+          <h3>Logiciels</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <span class="skill-dot"></span> LabVIEW
+            </div>
+            <div class="skill-item">
+              <span class="skill-dot"></span> Matlab
+            </div>
+            <div class="skill-item">
+              <span class="skill-dot"></span> Altium Designer
+            </div>
+            <div class="skill-item">
+              <span class="skill-dot"></span> SolidWorks
+            </div>
+            <div class="skill-item">
+              <span class="skill-dot"></span> AutoCAD
+            </div>
+            <div class="skill-item">
+              <span class="skill-dot"></span> PSpice
+            </div>
+          </div>
+        </div>
+        <!-- Techniques -->
+        <div class="skill-category">
+          <div class="skill-category-icon">⚙️</div>
+          <h3>Techniques</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <span class="skill-dot"></span> Câblage électrique
+            </div>
+            <div class="skill-item">
+              <span class="skill-dot"></span> Systèmes électroniques
+            </div>
+            <div class="skill-item">
+              <span class="skill-dot"></span> Acquisition de données
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-number">04.</span>
+        <h2 class="section-title">Projets</h2>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card reveal">
+          <div class="project-icon">📊</div>
+          <h3>Datalogger Basse Consommation</h3>
+          <p>
+            Développement d'un datalogger avec Arduino pour l'acquisition et le stockage 
+            de données sur carte SD avec traitement sous LabVIEW.
+          </p>
+          <div class="project-tags">
+            <span class="project-tag">Arduino</span>
+            <span class="project-tag">LabVIEW</span>
+            <span class="project-tag">SD Card</span>
+          </div>
+        </div>
+        <div class="project-card reveal">
+          <div class="project-icon">🏗️</div>
+          <h3>Contrôle de Niveau de Réservoir</h3>
+          <p>
+            Conception d'un système utilisant des capteurs et des relais pour contrôler 
+            automatiquement les pompes.
+          </p>
+          <div class="project-tags">
+            <span class="project-tag">Capteurs</span>
+            <span class="project-tag">Relais</span>
+            <span class="project-tag">Automatisation</span>
+          </div>
+        </div>
+        <div class="project-card reveal">
+          <div class="project-icon">🌬️</div>
+          <h3>Éolienne à Axe Vertical</h3>
+          <p>
+            Conception et réalisation d'une petite éolienne avec capteurs de vitesse, 
+            température et humidité.
+          </p>
+          <div class="project-tags">
+            <span class="project-tag">Énergie</span>
+            <span class="project-tag">Capteurs</span>
+            <span class="project-tag">Mécanique</span>
+          </div>
+        </div>
+        <div class="project-card reveal">
+          <div class="project-icon">🔢</div>
+          <h3>Instrument Virtuel LabVIEW</h3>
+          <p>
+            Développement d'un programme permettant de convertir des nombres 
+            arabes en nombres romains.
+          </p>
+          <div class="project-tags">
+            <span class="project-tag">LabVIEW</span>
+            <span class="project-tag">Algorithme</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="section" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-number">05.</span>
+        <h2 class="section-title">Expériences Professionnelles</h2>
+      </div>
+      <div class="experience-grid">
+        <div class="experience-card reveal">
+          <div class="experience-year">2024</div>
+          <div class="experience-details">
+            <h3>Stage de Fin d'Études (2 mois)</h3>
+            <p class="company">Office National de l'Électricité et de l'Eau Potable (ONEE)</p>
+            <p class="location-text">📍 Oujda, Maroc</p>
+            <ul class="experience-list">
+              <li>Étude de l'efficacité énergétique des stations de pompage</li>
+              <li>Diagnostic des équipements hydrauliques</li>
+              <li>Maintenance préventive des pompes</li>
+              <li>Câblage des moteurs et installation de relais de niveau</li>
+              <li>Réalisation d'un système de contrôle de niveau de réservoir</li>
+            </ul>
+          </div>
+        </div>
+        <div class="experience-card reveal">
+          <div class="experience-year">2023</div>
+          <div class="experience-details">
+            <h3>Stage d'Observation (1 mois)</h3>
+            <p class="company">Centre Hospitalier Universitaire Mohammed VI</p>
+            <p class="location-text">📍 Oujda, Maroc</p>
+            <ul class="experience-list">
+              <li>Observation du fonctionnement des équipements techniques</li>
+              <li>Découverte de l'environnement hospitalier et des systèmes électriques</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-number">06.</span>
+        <h2 class="section-title">Contact</h2>
+      </div>
+      <div class="contact-wrapper reveal">
+        <p>
+          Vous souhaitez discuter d'un projet, d'une opportunité de stage ou simplement échanger ? 
+          N'hésitez pas à me contacter. Je suis toujours ouverte aux nouvelles collaborations 
+          et défis techniques !
+        </p>
+        <div class="contact-links">
+          <a href="https://mail.google.com/mail/?view=cm&to=ahlam.boudour@etu.uca.fr" target="_blank" class="contact-link">
+  <span class="contact-link-icon">📧</span>
+  Email
+</a>
+          <a href="https://www.linkedin.com/in/ahlam-boudour-4a4453401/" target="_blank" rel="noopener" class="contact-link">
+            <span class="contact-link-icon">💼</span>
+            LinkedIn
+          </a>
+          <a href="https://github.com/ahlam-boudour" target="_blank" rel="noopener" class="contact-link">
+            <span class="contact-link-icon">🖥️</span>
+            GitHub
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>Conçu avec <span class="accent">♥</span> par Ahlam Boudour — 2025</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
